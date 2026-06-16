@@ -1,7 +1,14 @@
 import { Link } from 'react-router-dom'
 import bowlImage from '../../../assets/images/bowl.png'
+import SearchBar from '../../../components/common/SearchBar'
 
 export default function HeroSection() {
+  const handleSearch = (query) => {
+    if (query.trim()) {
+      window.location.href = `/restaurants?search=${encodeURIComponent(query)}`
+    }
+  }
+
   return (
     <section className="relative overflow-hidden py-14 sm:py-18 lg:py-20">
       <div className="absolute inset-x-0 top-0 h-40 bg-[linear-gradient(180deg,#ffe8cc_0%,rgba(255,232,204,0)_100%)]" />
@@ -18,6 +25,19 @@ export default function HeroSection() {
             <p className="max-w-2xl text-base leading-8 text-[#73625a] sm:text-lg">
               Order from favorite neighborhood restaurants with clear choices, smooth browsing, and cozy meals curated for everyday cravings.
             </p>
+
+            {/* Search Bar - Aesthetic integration */}
+            <div className="py-2">
+              <SearchBar
+                placeholder="Search for restaurants, cuisines, or dishes..."
+                onSearch={handleSearch}
+                showFilterButton={false}
+                showLocationButton={false}
+                variant="default"
+                className="mx-auto"
+              />
+            </div>
+
             <div className="flex flex-wrap gap-4">
               <Link to="/checkout" className="inline-flex items-center justify-center rounded-full bg-[#e9866a] px-8 py-3 text-sm font-semibold text-white shadow-lg shadow-[#f1b9aa]/40 transition hover:-translate-y-0.5 hover:bg-[#d97358]">
                 Order Now

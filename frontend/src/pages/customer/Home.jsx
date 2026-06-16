@@ -3,6 +3,7 @@ import OurCategoriesSections from './HomeSections/OurCategoriesSections'
 import TopRestaurantsSection from './HomeSections/TopRestaurantsSection'
 import SpecialOffers from './HomeSections/SpecialOffers'
 // import AppDownloadSection from './HomeSections/AppDownloadSection'
+import MobileAppDownload from './HomeSections/MobileAppDownload'
 import WhyChooseUsSection from './HomeSections/WhyChooseUsSection'
 
 /**
@@ -13,7 +14,8 @@ import WhyChooseUsSection from './HomeSections/WhyChooseUsSection'
  * 2. Category sections - food categories for easy navigation
  * 3. Special offers - promotional deals and discounts
  * 4. Top restaurants - featured restaurant listings
- * 5. Why choose us - value propositions and trust building
+ * 5. Mobile app download - encourage users to order from the app
+ * 6. Why choose us - value propositions and trust building
  * 
  * Uses gradient background for visual appeal and responsive design
  */
@@ -34,6 +36,7 @@ export default function Home() {
       
       {/* Download App Section - Mobile app promotion with phone mockup */}
       {/* <AppDownloadSection /> */}
+      <MobileAppDownload />
 
       {/* Why Choose Us Section - Build trust and confidence in the platform */}
       <WhyChooseUsSection />
